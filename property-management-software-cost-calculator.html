@@ -140,7 +140,7 @@
     ['TenantCloud Pro','/tenantcloud-review.html',true,function(n){return{c:tier(n,[[10,199],[30,399],[60,699],[1e9,999]]),note:'Accounting tier; priced by units managed'}}],
     ['Hemlane Basic','/hemlane-review.html',false,function(n){return{c:(34+2.5*n)*12,note:'Software only; monthly billing'}}],
     ['Rentec Direct','/rentec-direct-review.html',true,function(n){return n<=10?{c:300,note:'Starter, up to 10 properties'}:{c:600,from:true,note:'Pro/PM, rises with units'}}],
-    ['DoorLoop','/doorloop-pricing.html',true,function(n){var f=(n<=100?n*2.5:250+(n-100)*1.5)*12;return{c:Math.max(2388,f),from:true,note:'DoorLoop One, yearly billing: $2.50/unit/mo, $199/mo minimum'}},true],
+    ['DoorLoop','/doorloop-pricing.html',true,function(n){return n<=79?{c:2388,note:'DoorLoop One, yearly billing: $199/mo up to 79 units'}:{c:null,note:'Above 79 units: get a price from DoorLoop’s calculator'}},true],
     ['Buildium Essential','/buildium-alternatives.html',true,function(n){return{c:780,from:true,note:'Starting price; Growth from $202/mo'}}],
     ['AppFolio','/appfolio-alternatives.html',true,function(n){return n<50?{c:null,note:'50-unit minimum on Core'}:{c:1.49*n*12,from:true,note:'Core from $1.49/unit/mo; minimum spend applies'}}]
   ];
